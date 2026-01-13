@@ -1,0 +1,7 @@
+stages:
+  build:
+    cmd: .venv/bin/python stages/01_convert_rdf.py
+    deps:
+      - stages/01_convert_rdf.py
+    outs:
+      - brick

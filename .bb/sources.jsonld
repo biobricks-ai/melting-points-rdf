@@ -1,0 +1,20 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "dcat:Dataset",
+  "dcterms:title": "Melting Points (RDF)",
+  "dcterms:description": "RDF conversion of melting point dataset. Contains 274,922 compounds with experimental melting point values in Celsius.",
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "prov:wasDerivedFrom": {
+    "@type": "dcat:Dataset",
+    "@id": "https://github.com/biobricks-ai/melting-points",
+    "dcterms:identifier": "biobricks-ai/melting-points"
+  },
+  "prov:generatedAtTime": "2026-01-13",
+  "dcterms:conformsTo": {
+    "@id": "https://biobricks.ai/ontology/"
+  }
+}
