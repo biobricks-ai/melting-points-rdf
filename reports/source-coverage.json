@@ -1,0 +1,22 @@
+{
+  "converted_records": 274868,
+  "eligible_rows": 274868,
+  "emitted_statements": 3023550,
+  "explicit_exclusions": {
+    "invalid_smiles": 54,
+    "missing_required_value": 0
+  },
+  "identifier_row_coverage": 1.0,
+  "identifier_strategy": "RDKit standard InChIKey from each parseable source SMILES",
+  "invalid_smiles": 54,
+  "mapped_cell_coverage": 0.9998035806519667,
+  "mapped_nonempty_cells": 1099472,
+  "missing_required_value": 0,
+  "n_hexane_source_rows": 1,
+  "observations": 274868,
+  "record_count_coverage": 1.0,
+  "source_nonempty_cells": 1099688,
+  "source_rows": 274922,
+  "source_tables": 1,
+  "temperature_unit": "http://qudt.org/vocab/unit/DEG_C"
+}

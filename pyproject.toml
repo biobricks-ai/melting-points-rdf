@@ -1,0 +1,11 @@
+[project]
+name = "melting-points-rdf"
+version = "0.2.0"
+requires-python = ">=3.11"
+dependencies = ["biobricks>=0.3", "pyarrow>=16", "rdflib>=7", "rdkit>=2024"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

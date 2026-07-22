@@ -1,7 +1,13 @@
 stages:
   build:
-    cmd: .venv/bin/python stages/01_convert_rdf.py
+    cmd: uv run biobricks pull && uv run python stages/convert.py
     deps:
-      - stages/01_convert_rdf.py
+      - .bb/dependencies.txt
+      - stages/convert.py
     outs:
-      - brick
+      - brick/melting-points-rdf.nt
+    metrics:
+      - reports/source-coverage.json:
+          cache: false
+      - reports/ontology-health.json:
+          cache: false

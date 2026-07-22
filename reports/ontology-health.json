@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "blank_nodes": 0,
+    "classes": 2,
+    "identifier_subjects": 0,
+    "labeled_typed_subjects": 5459,
+    "linked_identifier_subjects": 0,
+    "measurements": 2677,
+    "measurements_with_units": 2677,
+    "predicates": 9,
+    "provenance_subjects": 2677,
+    "subjects": 5459,
+    "triples": 29762,
+    "typed_subjects": 5459
+  },
+  "findings": [],
+  "inputs": [
+    "/tmp/melting-points-sample.nt"
+  ],
+  "metrics": {
+    "blank_node_ratio": 0.0,
+    "measurement_without_unit_ratio": 0.0,
+    "novel_class_ratio": 0.0,
+    "novel_predicate_ratio": 0.0,
+    "unlabeled_typed_ratio": 0.0,
+    "unlinked_identifier_ratio": 0.0,
+    "untyped_subject_ratio": 0.0
+  },
+  "passed": true,
+  "schema_version": 1,
+  "score": 100,
+  "vocabulary": {
+    "novel_classes": [],
+    "novel_predicates": []
+  }
+}

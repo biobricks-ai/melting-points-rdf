@@ -1,0 +1,15 @@
+{
+  "approved_namespaces": [
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "http://www.w3.org/2000/01/rdf-schema#",
+    "http://www.w3.org/2004/02/skos/core#",
+    "http://purl.org/dc/terms/",
+    "http://semanticscience.org/resource/",
+    "http://purl.obolibrary.org/obo/",
+    "http://qudt.org/vocab/unit/"
+  ],
+  "local_namespaces": ["https://biobricks.ai/melting-points-rdf/"],
+  "allowed_classes": [],
+  "allowed_predicates": [],
+  "min_score": 80
+}

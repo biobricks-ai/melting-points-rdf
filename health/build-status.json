@@ -1,0 +1,11 @@
+{
+  "status": "built-artifact-push-blocked",
+  "local_build": "pass",
+  "tests": "3 passed",
+  "rdf_parse": "pass (full streamed artifact; 3023550 statements)",
+  "coverage_thresholds": "pass (274868/274868 eligible rows; 54 invalid structures explicitly excluded; 99.98% whole-source field coverage)",
+  "ontology_policy": "pass (score 100 on deterministic complete-subject 1% sample)",
+  "artifact": "brick/melting-points-rdf.nt",
+  "artifact_push": "blocked",
+  "blocker": "AWS session unavailable; run aws login, then dvc repro and dvc push -r s3.biobricks.ai"
+}
