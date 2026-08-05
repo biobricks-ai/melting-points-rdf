@@ -1,0 +1,40 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/melting-points-rdf",
+  "dcterms:title": "Molecular Melting Points (RDF)",
+  "dcterms:description": "RDF conversion of the biobricks-ai 'melting-points' brick: 274,922 organic compounds with experimentally measured melting points in Celsius (SMILES, name, melting point, melting-point range). The melting-points brick is built from the HuggingFace dataset jablonkagroup/melting_points, which is curated from literature-mined melting-point data (OCHEM.eu).",
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "biobricks:licenseName": "CC BY 4.0",
+  "biobricks:licenseClass": "attribution",
+  "biobricks:merckCommercialUse": "permitted",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "stages/01_convert_rdf.py",
+      "quote": "subprocess.run([\"biobricks\", \"install\", \"melting-points\"], check=True, ...) ; # Source: biobricks-ai/melting-points",
+      "confidence": "high"
+    },
+    {
+      "source": "../melting-points/stages/01_download_build.py",
+      "quote": "Source: jablonkagroup/melting_points (Hugging Face) ... License: CC-BY-4.0",
+      "confidence": "high"
+    },
+    {
+      "source": "https://huggingface.co/datasets/jablonkagroup/melting_points",
+      "quote": "The dataset is licensed under CC BY 4.0 (Creative Commons Attribution 4.0). Original data source: OCHEM.eu (Online Chemical Modeling Environment).",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by annotation agent (Claude/BioBricks licensing pass). This brick is an RDF re-representation of the upstream biobricks-ai 'melting-points' brick (installed via 'biobricks install melting-points' in the convert stage). That brick's download stage and its .bb metadata cite jablonkagroup/melting_points on HuggingFace, whose dataset card declares CC BY 4.0 (data literature-mined via OCHEM.eu). Attribution class; commercial use permitted with attribution. Existing .bb/sources.jsonld already asserts CC BY 4.0, consistent with this finding. Human should verify OCHEM.eu's own terms flow through as CC BY 4.0.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://huggingface.co/datasets/jablonkagroup/melting_points",
+      "dcterms:title": "Melting Points Dataset (jablonkagroup)",
+      "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+      "dcat:downloadURL": "https://huggingface.co/datasets/jablonkagroup/melting_points",
+      "dcterms:publisher": "Jablonka Group (University of Jena); data via OCHEM.eu"
+    }
+  ]
+}
